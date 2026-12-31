@@ -62,6 +62,35 @@ Corporate site for my New Delhi trade company: commodity sourcing (agri products
 
 ---
 
+## Open-Source Engineering & Automation Stack
+
+Behind these live businesses is a set of open-source, evidence-first tools and playbooks I publish and reuse across ventures and client engagements:
+
+| Repository | Purpose | Connected Ventures |
+|---|---|---|
+| [`multimodal-compliance-auditor`](https://github.com/NoorSiddiquiDubai/multimodal-compliance-auditor) | Deterministic PDF/Image OCR & rule engine for FDA 21 CFR, UAE MoIAT, EU EFSA, and UN GHS Agro-Chemical labels | Agro National, Aramco India, eTaxDial, IZN AI |
+| [`sovereign-ai-agent-engine`](https://github.com/NoorSiddiquiDubai/sovereign-ai-agent-engine) | Self-hosted multi-tenant HITL workflow engine (Ollama + SQLite + signed webhooks + Operator Console) | Agro National, RoshanTax, Tripvizer, Aramco India |
+| [`ai-agent-working-contract`](https://github.com/NoorSiddiquiDubai/ai-agent-working-contract) | Evidence-first `AGENTS.md` contract, reviewer playbook, zero-dependency CLI auditor, and reusable GitHub Action | All repositories & client codebase audits |
+| [`devops-case-studies`](https://github.com/NoorSiddiquiDubai/devops-case-studies) | 6 sanitized production DevOps case studies (CI/Playwright, blue/green, RAID-6 rescue, EC2 cutover, secret scanning, Ollama hardening) + reusable shell scripts | Production Linux servers & client rescues |
+| [`izn-ai`](https://github.com/NoorSiddiquiDubai/izn-ai) | Public overview, privacy architecture, security policy, roadmap, and beta issue tracker for IZN AI | IZN AI (UAE & GCC) |
+
+```mermaid
+flowchart LR
+    WEB["Live Ventures (Agro National · eTaxDial · RoshanTax · Tripvizer · Aramco India · VSJKSB)"]
+    WEB --> ENGINE["sovereign-ai-agent-engine (HITL Intake & Approvals)"]
+    WEB --> COMP["multimodal-compliance-auditor (FDA / MoIAT / EU / GHS)"]
+    ENG["ai-agent-working-contract (Honest Audit CLI & Action)"] --> ENGINE & COMP
+    OPS["devops-case-studies (Hardening & Zero-Downtime Ops)"] --> ENGINE & COMP
+    COMP --> IZN["IZN AI (Private UAE/GCC Platform)"]
+```
+
+---
+
 ## Work with me
 
-I build websites, CRMs and AI automation for trading companies and other B2B businesses, and I run them in production. Reach me on [LinkedIn](https://www.linkedin.com/in/nooruddinsiddiqui).
+I build websites, B2B CRMs, self-hosted AI automation, and hardened Linux infrastructure for trading companies and regulated businesses, and I run them in production.
+
+- **LinkedIn:** [linkedin.com/in/nooruddinsiddiqui](https://www.linkedin.com/in/nooruddinsiddiqui)
+- **Central Directory & Fixed-Price Packages:** [linktr.ee/noorsiddiqui](https://linktr.ee/noorsiddiqui)
+- **Email:** [hello@al-izn.com](mailto:hello@al-izn.com)
+
